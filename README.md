@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
   <br/><br/>
-  <a href="https://kritport.vercel.app">
+  <a href="https://kritportx.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-111?style=flat&logo=vercel&logoColor=white" />
   </a>
 </div>
